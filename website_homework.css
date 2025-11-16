@@ -1,0 +1,67 @@
+header {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  border: solid;
+  border-radius: 1px;
+  border-color:  rgba(205, 17, 17, 0.5) ;
+  background-color: green ;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.reservation_button{
+  width:120px;
+  height: 40px;
+  border-radius: 8px;
+  border-radius: green;
+  border: solid;
+  border-width: 1px;
+  background-color: white;
+  color:rgba(255, 0, 0, 0.5)
+}
+.reservation_button:hover{
+  background-color:rgba(255, 0, 0, 0.5);
+  color: white;
+  cursor: pointer;
+}
+.menu_button{
+  width:140px;
+  height: 20px;
+  border-radius: 2px;
+  border-radius: green;
+  border: solid;
+  border-width: 1px;
+  background-color: white;
+  color:rgba(255, 0, 0, 0.5)
+}
+.menu_button:hover{
+  background-color:rgba(255, 0, 0, 0.5);
+  color: white;
+  cursor: pointer;
+}
+.logo_text{
+  color:  rgba(205, 17, 17, 0.5) ;
+}
+.text-overlay{
+  position: absolute;
+  top: 250px;
+  left: 375px;
+  color: white;
+}
+.text{
+  position: absolute;
+  top: 300px;
+  left: 320px;
+  color: White;
+}
+.button{
+  position: absolute;
+  top: 350px;
+  left: 435px;
+}
+footer{
+  background-color: red;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.header_3{
+  color: green;
+}
